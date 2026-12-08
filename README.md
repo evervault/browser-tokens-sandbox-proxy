@@ -109,6 +109,14 @@ gh attestation verify oci://ghcr.io/evervault/browser-tokens-sandbox-proxy:lates
 - Throughput is capped by your upload speed, and every request adds a round trip to your network.
 - Merchants can still rate-limit or challenge a single IP address that runs many sessions.
 
+## Development
+
+The Nix flake gives a shell with the Go toolchain:
+
+```sh
+nix develop -c go test -race ./...
+```
+
 ## License
 
 [MIT](LICENSE)
